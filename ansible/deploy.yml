@@ -27,7 +27,7 @@
 # =============================================================================
 
 - name: Deploy wizardle project
-  hosts: bluh
+  hosts: jans
 
   vars:
     project_dir: /srv/projects/wizardle

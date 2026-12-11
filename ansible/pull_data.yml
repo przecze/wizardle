@@ -7,7 +7,7 @@
 # =============================================================================
 
 - name: Pull prod data to dev
-  hosts: bluh
+  hosts: jans
 
   vars:
     project_dir: /srv/projects/wizardle
