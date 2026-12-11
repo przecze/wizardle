@@ -36,7 +36,7 @@ services:
     restart: unless-stopped
 
   nginx:
-    image: nginx:1.31.9-alpine
+    image: nginx:1.31.11-alpine
     volumes:
       - ./nginx.conf.template:/etc/nginx/templates/nginx.conf.template:ro
       - ./nginx/html:/usr/share/nginx/html:ro
